@@ -7,9 +7,13 @@
       href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
+    <title>Italo Crestani - Portfolio</title>
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
@@ -30,8 +34,8 @@
             <li><a href="#contato">Contato</a></li>
           </ul>
 
-          <button class="theme-button">
-            <i data-lucide="sun"></i>
+          <button class="menu-toggle" id="menu-toggle">
+            <i data-lucide="menu"></i>
           </button>
         </nav>
       </header>
@@ -91,6 +95,10 @@
             <img src="./assets/icons/code.png" class="asset code-icon" />
           </div>
         </div>
+
+        <div class="scroll-indicator">
+          <i data-lucide="chevron-down"></i>
+        </div>
       </section>
 
       <section id="sobre">
@@ -104,7 +112,10 @@
 
         <div class="aboutme">
           <div class="myself">
-            <img src="./assets/perfil.png" alt="Retrato Italo Crestani" />
+            <img
+              src="./assets/foto-white.png"
+              alt="Retrato de Italo Crestani"
+            />
 
             <div class="card-me">
               <p class="name">Italo Crestani</p>
@@ -121,9 +132,9 @@
                 <h2>Quem sou</h2>
                 <p>
                   Sou estudante de Análise e Desenvolvimento de Sistemas e
-                  apaixonado por tecnologia. Atualmente foco meus estudos no
-                  desenvolvimento Front-end, buscando criar interfaces modernas,
-                  responsivas e intuitivas.
+                  atualmente foco meus estudos no desenvolvimento Front-end.
+                  Busco sempre criar interfaces modernas, responsivas e
+                  intuitivas.
                 </p>
               </div>
             </div>
@@ -164,7 +175,10 @@
         <div class="highlights">
           <div class="card">
             <div>
-              <img src="./assets/icons/dev.png" alt="icone de desenvolvimento" />
+              <img
+                src="./assets/icons/dev.png"
+                alt="icone de desenvolvimento"
+              />
             </div>
 
             <div>
@@ -224,11 +238,214 @@
         </div>
       </section>
 
-      <section id="projetos"></section>
+      <section id="projetos">
+        <div class="projects">
+          <h2>Meus <span>projetos</span></h2>
+          <p>
+            Alguns projetos que desenvolvi para praticar e aplicar meus
+            conhecimentos.
+          </p>
+        </div>
 
-      <section id="formacao"></section>
+        <div class="cards">
+          <div class="project-card">
+            <div class="cover">
+              <img
+                src="./assets/cover-bookly.png"
+                alt="Capa do projeto Bookly"
+              />
+            </div>
 
-      <section id="contato"></section>
+            <div class="project-infos">
+              <h3>Bookly</h3>
+              <p>
+                Aplicação para gerenciamento de livros com listas
+                personalizadas.
+              </p>
+            </div>
+
+            <div class="project-languages">
+              <p class="project-language">React</p>
+              <p class="project-language">TypeScript</p>
+              <p class="project-language">Tailwind CSS</p>
+            </div>
+
+            <a
+              href="https://bookly-bookshelf.vercel.app/"
+              target="_blank"
+              class="project-button"
+            >
+              Ver projeto
+            </a>
+          </div>
+
+          <div class="project-card">
+            <div class="cover">
+              <img
+                src="./assets/cover-webcars.png"
+                alt="Capa do projeto Web-Cars"
+              />
+            </div>
+
+            <div class="project-infos">
+              <h3>Web-Cars</h3>
+              <p>
+                E-commerce mordeno e responsivo para venda e compra de carros
+                usados.
+              </p>
+            </div>
+
+            <div class="project-languages">
+              <p class="project-language">React</p>
+              <p class="project-language">TypeScript</p>
+              <p class="project-language">Tailwind CSS</p>
+            </div>
+
+            <a
+              href="https://web-cars-steel.vercel.app/"
+              target="_blank"
+              class="project-button"
+            >
+              Ver projeto
+            </a>
+          </div>
+
+          <div class="project-card">
+            <div class="cover">
+              <img
+                src="./assets/cover-devlinks.png"
+                alt="Capa do projeto Dev Links"
+              />
+            </div>
+
+            <div class="project-infos">
+              <h3>Dev Links</h3>
+              <p>
+                Um agregador de links que centraliza seus principais links em um
+                só lugar.
+              </p>
+            </div>
+
+            <div class="project-languages">
+              <p class="project-language">React</p>
+              <p class="project-language">TypeScript</p>
+              <p class="project-language">Tailwind CSS</p>
+            </div>
+
+            <a
+              href="https://dev-links-ashen.vercel.app/"
+              target="_blank"
+              class="project-button"
+            >
+              Ver projeto
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="formacao">
+        <div class="formation">
+          <h2>Minha <span>jornada</span></h2>
+          <p>Minha trajetória acadêmica e de aprendizado até aqui.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
+              <p class="timeline-institution">
+                Centro Universitário Internacional UNINTER
+              </p>
+              <span class="timeline-period">2025 - 2028</span>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <h3>Cursos e certificações Front-end</h3>
+              <p class="timeline-institution">
+                Curso em Vídeo, Rocketseat e Udemy
+              </p>
+              <p class="timeline-description">
+                HTML, CSS, JavaScript, React, TypeScript e UI/UX.
+              </p>
+              <span class="timeline-period">2025 - Presente</span>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <h3>Back-end e outras tecnologias</h3>
+              <p class="timeline-institution">Udemy e outros</p>
+              <p class="timeline-description">C#, SQL, Docker e Git.</p>
+              <span class="timeline-period">2026 - Presente</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato">
+        <div class="contact">
+          <div class="contact-left">
+            <span>Contato</span>
+            <h2>Vamos <span>conversar?</span></h2>
+            <p>
+              Estou sempre aberto a novas oportunidades, projetos e parcerias.
+              Entre em contato!
+            </p>
+
+            <div class="social-links">
+              <a
+                href="https://github.com/ItaloCrestani"
+                target="_blank"
+                aria-label="GitHub"
+              >
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/italo-crestani/"
+                target="_blank"
+                aria-label="LinkedIn"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a
+                href="https://www.instagram.com/italocrestani_/"
+                target="_blank"
+                aria-label="Instagram"
+              >
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-right">
+            <form class="form" onsubmit="return false;">
+              <div class="form-row">
+                <input type="text" placeholder="Seu nome" required />
+                <input type="email" placeholder="Seu e-mail" required />
+              </div>
+              <textarea placeholder="Sua mensagem" rows="5" required></textarea>
+              <button class="send-button">
+                Enviar mensagem
+                <i data-lucide="send"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <div class="modal" id="modal">
+        <div class="modal-content">
+          <i data-lucide="check-circle"></i>
+          <h3>Mensagem enviada!</h3>
+          <p>Obrigado pelo contato. Retornarei em breve.</p>
+          <button id="modal-close">Fechar</button>
+        </div>
+      </div>
     </div>
 
     <script src="./script.js"></script>
